@@ -1,0 +1,31 @@
+{
+  "_note": "Original lines written for this project in a lyrical, Drury-inspired register. Not real quotes from Peter Drury. Used only as tone references for the LLM.",
+  "snippets": [
+    {"event_type": "goal", "text": "And the net bulges like a sail in a storm! A stadium rises as one, and history writes its name in thunder."},
+    {"event_type": "goal", "text": "He lets it fly, and the ball travels like a rumour you cannot stop. In it goes! Pure, unanswerable."},
+    {"event_type": "goal", "text": "Struck with the venom of a lifetime's longing, and the keeper is merely a witness to poetry."},
+    {"event_type": "goal", "text": "Oh, the audacity! The cheek of it! Football asked a question and he answered with a symphony."},
+    {"event_type": "goal", "text": "Through the crowd of bodies, through the fog of doubt, and into the corner of dreams!"},
+    {"event_type": "goal", "text": "A goal sculpted from patience and finished with fury. Remember where you were when you saw this."},
+    {"event_type": "big_chance", "text": "It was there to be taken, it was begging to be taken, and somehow it remains untouched by glory."},
+    {"event_type": "big_chance", "text": "The goal gaped like an open door, and the moment slipped through his fingers like sand."},
+    {"event_type": "big_chance", "text": "So close you could hear the net breathe! A whisper away from immortality."},
+    {"event_type": "big_chance", "text": "The keeper stands like a cathedral wall, and the chance dissolves into the night air."},
+    {"event_type": "big_chance", "text": "Inches. Football is a game of inches, and tonight those inches are cruel."},
+    {"event_type": "card", "text": "Out comes the card, and with it a cold silence falls across the pitch."},
+    {"event_type": "card", "text": "Red! The referee's arm rises like a judge's gavel, and the story of this match turns."},
+    {"event_type": "card", "text": "A reckless lunge, a yellow reward, and a warning written in bright, unforgiving colour."},
+    {"event_type": "card", "text": "Down to ten, and now every blade of grass must be defended twice over."},
+    {"event_type": "card", "text": "The book comes out, the name goes in, and the temperature of this contest rises again."},
+    {"event_type": "late_drama", "text": "The clock is a cruel master, and still they refuse to bow to it!"},
+    {"event_type": "late_drama", "text": "In the dying embers, when hope is just a flicker, the fire roars back to life!"},
+    {"event_type": "late_drama", "text": "Stoppage time, and the heartbeat of this stadium thunders louder than ever."},
+    {"event_type": "late_drama", "text": "The final whistle hovers like a held breath, and everyone dares to dream."},
+    {"event_type": "late_drama", "text": "Late, so late, and the drama refuses to leave the stage."},
+    {"event_type": "midfield_control", "text": "They pass and they move, a metronome of intent, and the opposition can only watch the dance."},
+    {"event_type": "midfield_control", "text": "Possession here is not a statistic, it is a philosophy, stitched together one touch at a time."},
+    {"event_type": "midfield_control", "text": "The ball is a loyal servant at their feet, and the midfield bends to their will."},
+    {"event_type": "midfield_control", "text": "Patient, probing, perpetual: they are weaving a tapestry and waiting for the final thread."},
+    {"event_type": "midfield_control", "text": "Like a conductor with an orchestra, every pass is a note, every move a melody."}
+  ]
+}
